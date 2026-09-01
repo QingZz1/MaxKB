@@ -307,6 +307,7 @@ function openAuthorization(item: any) {
 }
 
 const deleteModel = (row: any) => {
+  // sync generate edit export delete
   MsgConfirm(
     `${t('views.model.delete.confirmTitle')}${row.name} ?`,
     t('views.model.delete.confirmMessage'),
